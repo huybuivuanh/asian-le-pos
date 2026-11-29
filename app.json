@@ -2,7 +2,7 @@
   "expo": {
     "name": "Asian Le POS",
     "slug": "AsianLePOS",
-    "version": "1.0.10",
+    "version": "1.0.11",
     "orientation": "portrait",
     "scheme": "asianlepos",
     "icon": "./assets/icon.png",
@@ -76,6 +76,12 @@
       "eas": {
         "projectId": "bd6bb901-42a6-4070-b463-004b9564fe92"
       }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/bd6bb901-42a6-4070-b463-004b9564fe92"
     }
   }
 }
